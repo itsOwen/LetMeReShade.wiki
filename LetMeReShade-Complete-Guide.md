@@ -1,9 +1,20 @@
+<h1 align="center">
+  LetMeReShade
+</h1>
+<p align="center">
+  <img src="https://github.com/itsOwen/LetMeReShade/blob/main/assets/shade.jpg" alt="Centered Image" width="800"/>
+</p>
+<p align="center">
+  <i>LetMeReShade is a tool that allows users to apply custom shaders and visual effects to their favorite games, enhancing graphics and providing a unique visual experience tailored to individual preferences. This is a Ultimate Steam Deck graphics enhancement suite with advanced shader customization and Vulkan support via VkBasalt!</i>
+</p>
+
 ## Table of Contents
 - [Installation](#installation)
   - [Decky Store Installation](#decky-store-installation)
   - [Manual Installation](#manual-installation)
 - [Plugin Overview](#plugin-overview)
 - [Installing ReShade & VkBasalt](#installing-reshade--vkbasalt)
+  - [Video Overview + Usage](#video-overview)
   - [ReShade Installation Options](#reshade-installation-options)
   - [VkBasalt Installation](#vkbasalt-installation)
 - [Applying Shaders to Games](#applying-shaders-to-games)
@@ -55,6 +66,10 @@ These tools allow you to apply post-processing effects to your games, including:
 - Anti-aliasing improvements
 - Depth-based effects
 - Ambient occlusion, screen-space reflections, and more
+
+## Video Overview
+
+[![Video Title](https://img.youtube.com/vi/RvPkeBeSgoQ/0.jpg)](https://www.youtube.com/watch?v=RvPkeBeSgoQ&t=10s)
 
 ## Installing ReShade & VkBasalt
 
