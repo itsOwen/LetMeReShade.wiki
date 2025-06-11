@@ -1,5 +1,3 @@
-# LetMeReShade - Complete User Guide 🎮✨
-
 ## Table of Contents
 - [Installation](#installation)
   - [Decky Store Installation](#decky-store-installation)
