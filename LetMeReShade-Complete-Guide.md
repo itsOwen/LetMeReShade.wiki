@@ -289,11 +289,11 @@ A: Some games on Steam offer both Linux and Windows versions. ReShade only works
 **Q: Can I use ReShade and VkBasalt together?**  
 A: No, you should use ReShade for DirectX/OpenGL games and VkBasalt for Vulkan games. Using both on the same game will likely cause conflicts.
 
-**Q: Where can I find more shaders?**  
+**Q: Where can I find more shaders?**
 A: You can find additional shaders from:
-- [[ReShade Forum](https://reshade.me/forum/shader-presentation)](https://reshade.me/forum/shader-presentation)
-- [[GitHub repositories](https://github.com/topics/reshade-shaders)](https://github.com/topics/reshade-shaders)
-- [[Nexus Mods](https://www.nexusmods.com/)](https://www.nexusmods.com/) (search for ReShade presets)
+- [ReShade Forum](https://reshade.me/forum/shader-presentation)
+- [GitHub repositories](https://github.com/topics/reshade-shaders)
+- [Nexus Mods](https://www.nexusmods.com/) (search for ReShade presets)
 
 **Q: How do I backup my configurations?**  
 A: To backup your configurations, save these directories:
