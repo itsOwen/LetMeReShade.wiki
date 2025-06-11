@@ -32,14 +32,15 @@
 3. Select the Decky icon (the plug icon)
 4. Go to the Store tab
 5. Search for "LetMeReShade" and click Install
-6. After installation completes, restart your Steam Deck
+6. Enjoy.
 
 ### Manual Installation
 
 1. Download the latest release from [GitHub Releases](https://github.com/itsOwen/LetMeReShade/releases)
-2. Extract the zip file
-3. Place the extracted folder in `~/homebrew/plugins/` (create the directory if it doesn't exist)
-4. Restart your Steam Deck or reload Decky Loader
+2. Download Decky Loader Plugin.
+3. Enable Developer mode in decky settings.
+4. Browse the file manager and select the zip.
+5. Wait for the process to complete.
 
 ## Plugin Overview
 
@@ -215,6 +216,7 @@ casSharpness = 0.4
 - Verify the correct DLL override is selected
 - Ensure HOME key is properly mapped
 - Check if the game supports the selected enhancement engine
+- Check if the Reshade files are in the right directory (Due to a lot of exe in games it could place the files in wrong directory) So you can manually copy paste those files where the game exe is.
 - For Vulkan games, remember VkBasalt doesn't have a menu like ReShade
 
 **Game Crashes on Launch**
@@ -222,6 +224,7 @@ casSharpness = 0.4
 - Disable any third-party overlays (Steam overlay, Discord, etc.)
 - Check for compatibility with the game
 - Make sure you're using the Windows version of the game through Proton
+- Some Games like Crysis 2 Maximum Edition will give error on launch try removing the launch options
 
 **Performance Issues**
 - Disable resource-intensive shaders
