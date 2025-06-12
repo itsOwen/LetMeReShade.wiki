@@ -119,6 +119,8 @@ When selecting an API/DLL override, consider the following:
 * **OpenGL32**: For OpenGL-based games.
 * **Other options**: For specific edge cases where the common options don't work.
 
+If you're unsure which API your game uses, you can often find this information in the [PCGamingWiki Graphics API Database](https://www.pcgamingwiki.com/wiki/Category:Graphics_API).
+
 ---
 
 ## 🖥️ Using ReShade In-Game
@@ -236,7 +238,7 @@ casSharpness = 0.4
     * Try a different DLL override.
     * Disable other third-party overlays (e.g., from Discord).
     * Make sure you're using the Windows version of the game through Proton.
-    * Some games (e.g., Crysis 2 Maximum Edition) may error on launch; try removing the launch options set by the plugin (some games don't need it).
+    * Some games (e.g., Crysis 2 Maximum Edition) may error on launch; try removing the launch options (some games don't require it).
 
 * **Performance Issues**
     * Disable resource-intensive shaders (e.g., ray tracing, complex ambient occlusion).
