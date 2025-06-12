@@ -8,32 +8,6 @@
   <i>LetMeReShade is a tool that allows users to apply custom shaders and visual effects to their favorite games, enhancing graphics and providing a unique visual experience tailored to individual preferences. This is a Ultimate Steam Deck graphics enhancement suite with advanced shader customization and Vulkan support via VkBasalt!</i>
 </p>
 
-## Table of Contents
-- [Installation](#installation)
-  - [Decky Store Installation](#decky-store-installation)
-  - [Manual Installation](#manual-installation)
-- [Plugin Overview](#plugin-overview)
-- [Installing ReShade & VkBasalt](#installing-reshade--vkbasalt)
-  - [Video Overview + Usage](#video-overview)
-  - [ReShade Installation Options](#reshade-installation-options)
-  - [VkBasalt Installation](#vkbasalt-installation)
-- [Applying Shaders to Games](#applying-shaders-to-games)
-  - [Steam Games](#steam-games)
-  - [Heroic Games](#heroic-games)
-  - [API/DLL Selection Guide](#apidll-selection-guide)
-- [Using ReShade In-Game](#using-reshade-in-game)
-- [Custom Shaders](#custom-shaders)
-  - [Directory Structure](#directory-structure)
-  - [Installing Custom Shaders](#installing-custom-shaders)
-  - [Creating Presets](#creating-presets)
-- [Manual Patching](#manual-patching)
-- [Configuration Files](#configuration-files)
-- [Troubleshooting](#troubleshooting)
-  - [Common Issues](#common-issues)
-  - [Linux Games vs Windows Games](#linux-games-vs-windows-games)
-  - [Game-Specific Solutions](#game-specific-solutions)
-- [FAQ](#faq)
-
 ## Installation
 
 ### Decky Store Installation
